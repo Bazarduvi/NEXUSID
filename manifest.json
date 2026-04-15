@@ -1,6 +1,6 @@
 {
-  "name": "NEXUS IDE — Stargate Edition",
-  "short_name": "NEXUS IDE",
+  "name": "NEXUSID — Stargate Edition",
+  "short_name": "NEXUSID",
   "description": "AI-powered code editor and PWA studio with Monaco Editor, multi-API AI chat, and Stargate Atlantis design.",
   "start_url": "/",
   "scope": "/",
